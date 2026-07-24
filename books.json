@@ -1,0 +1,65 @@
+[
+    {
+        "book_id": "B001",
+        "title": "The Hobbit",
+        "author": "J.R.R. Tolkien",
+        "category": "Fantasy",
+        "publication_year": 1937,
+        "total_copies": 4,
+        "available_copies": 3
+    },
+    {
+        "book_id": "B002",
+        "title": "A Brief History of Time",
+        "author": "Stephen Hawking",
+        "category": "Science",
+        "publication_year": 1988,
+        "total_copies": 3,
+        "available_copies": 0
+    },
+    {
+        "book_id": "B003",
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "category": "Technology",
+        "publication_year": 2008,
+        "total_copies": 5,
+        "available_copies": 4
+    },
+    {
+        "book_id": "B004",
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "category": "Technology",
+        "publication_year": 1999,
+        "total_copies": 2,
+        "available_copies": 2
+    },
+    {
+        "book_id": "B005",
+        "title": "1984",
+        "author": "George Orwell",
+        "category": "Fiction",
+        "publication_year": 1949,
+        "total_copies": 6,
+        "available_copies": 5
+    },
+    {
+        "book_id": "B006",
+        "title": "Sapiens",
+        "author": "Yuval Noah Harari",
+        "category": "History",
+        "publication_year": 2011,
+        "total_copies": 3,
+        "available_copies": 3
+    },
+    {
+        "book_id": "B007",
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "category": "Fiction",
+        "publication_year": 1988,
+        "total_copies": 4,
+        "available_copies": 4
+    }
+]

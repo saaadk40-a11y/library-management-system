@@ -1,0 +1,8 @@
+Book ID,Title,Author,Category,Publication Year,Total Copies,Available Copies
+B001,The Hobbit,J.R.R. Tolkien,Fantasy,1937,4,3
+B002,A Brief History of Time,Stephen Hawking,Science,1988,3,0
+B003,Clean Code,Robert C. Martin,Technology,2008,5,4
+B004,The Pragmatic Programmer,Andrew Hunt,Technology,1999,2,2
+B005,1984,George Orwell,Fiction,1949,6,5
+B006,Sapiens,Yuval Noah Harari,History,2011,3,3
+B007,The Alchemist,Paulo Coelho,Fiction,1988,4,4

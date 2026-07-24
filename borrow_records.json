@@ -1,0 +1,74 @@
+[
+    {
+        "borrow_id": "B0001",
+        "book_id": "B003",
+        "book_title": "Clean Code",
+        "borrower_name": "Alice Johnson",
+        "borrow_date": "2026-07-24",
+        "return_date": "2026-07-24",
+        "status": "Returned"
+    },
+    {
+        "borrow_id": "B0002",
+        "book_id": "B003",
+        "book_title": "Clean Code",
+        "borrower_name": "Bob Smith",
+        "borrow_date": "2026-07-24",
+        "return_date": "2026-07-24",
+        "status": "Returned"
+    },
+    {
+        "borrow_id": "B0003",
+        "book_id": "B005",
+        "book_title": "1984",
+        "borrower_name": "Charlie Davis",
+        "borrow_date": "2026-07-24",
+        "return_date": null,
+        "status": "Borrowed"
+    },
+    {
+        "borrow_id": "B0004",
+        "book_id": "B001",
+        "book_title": "The Hobbit",
+        "borrower_name": "Diana Prince",
+        "borrow_date": "2026-07-24",
+        "return_date": null,
+        "status": "Borrowed"
+    },
+    {
+        "borrow_id": "B0005",
+        "book_id": "B003",
+        "book_title": "Clean Code",
+        "borrower_name": "Ethan Wright",
+        "borrow_date": "2026-07-24",
+        "return_date": null,
+        "status": "Borrowed"
+    },
+    {
+        "borrow_id": "B0006",
+        "book_id": "B002",
+        "book_title": "A Brief History of Time",
+        "borrower_name": "Stress Test",
+        "borrow_date": "2026-07-24",
+        "return_date": null,
+        "status": "Borrowed"
+    },
+    {
+        "borrow_id": "B0007",
+        "book_id": "B002",
+        "book_title": "A Brief History of Time",
+        "borrower_name": "Stress Test",
+        "borrow_date": "2026-07-24",
+        "return_date": null,
+        "status": "Borrowed"
+    },
+    {
+        "borrow_id": "B0008",
+        "book_id": "B002",
+        "book_title": "A Brief History of Time",
+        "borrower_name": "Stress Test",
+        "borrow_date": "2026-07-24",
+        "return_date": null,
+        "status": "Borrowed"
+    }
+]

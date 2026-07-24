@@ -1,0 +1,20 @@
+==================================================
+            LIBRARY MANAGEMENT REPORT
+==================================================
+Total Books (unique titles):      7
+Total Copies (all books):         27
+Total Available Copies:           21
+Total Borrowed Copies:             6
+
+Books per Category:
+   - Fantasy: 1
+   - Science: 1
+   - Technology: 2
+   - Fiction: 2
+   - History: 1
+
+Most Borrowed Book:               Clean Code (Book ID: B003) - 3 times
+Number of Active Borrowers:        4
+
+Report Generated On:              2026-07-24 11:09:16
+==================================================
